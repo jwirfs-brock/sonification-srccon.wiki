@@ -22,5 +22,11 @@ _TODO - Add tools and links_
 - Item 2
 - Etc.
 
+## Resources On Sonification
+Here are some useful articles:
+- [Data-Driven DJ](https://datadrivendj.com/) - Brian Foo's experiments with data and music, with detailed notes on his process
+- [Audification/Sonification](http://www.musanim.com/mam/audifica.htm) - An overview from Stephen Malinowski
+- [The Sonification Handbook](http://sonification.de/handbook) - A free, downloadable book
+
 ## Your Sonifications
 Coming soon! If you'd like, we'll post your projects (in whatever form they reach by the end of the session) here.
