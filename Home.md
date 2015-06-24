@@ -29,6 +29,7 @@ Here are some tools and software that might be useful as you rapidly prototype a
 - [HTML5 Drum Machine](http://html5drummachine.com/)
 - [Audiosauna](http://www.audiosauna.com/studio/) - Browser-based sound studio
 - [Audiotool](http://www.audiotool.com/) - Another browser-based sound studio
+- [Audacity](http://audacityteam.org/) - Free desktop sound editing software
 
 ## Resources On Sonification
 Here are some useful articles:
