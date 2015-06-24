@@ -16,15 +16,19 @@ We've collected as many examples of data audioization as we could find (honestly
 Have other examples? Tweet them to Jordan - [@jordanwb](https://twitter.com/jordanwb).
 
 ## Tools
+_TODO - Finish adding tools and links_
 Here are some tools and software that might be useful as you rapidly prototype a sonification of the comic book character data:
 ### Sonification software
 - [SoniPy](http://www.sonification.com.au/sonipy/) - TODO add description
 - [ChucK](http://chuck.cs.princeton.edu/) - TODO add description
 - [MIDITime](https://github.com/cirlabs/miditime)
-- [audiolyzR](http://cran.r-project.org/web/packages/audiolyzR/index.html) - Sonification package for R ([demo](https://www.youtube.com/watch?v=gVn74OceIfw), [blog article](http://civilstat.com/2013/01/audiolyzr-data-sonification-with-r/))
+- [audiolyzR](http://cran.r-project.org/web/packages/audiolyzR/index.html) - Sonification package for R ([demo](https://www.youtube.com/watch?v=gVn74OceIfw), [blog article](http://civilstat.com/2013/01/audiolyzr-data-sonification-with-r/)) 
+
 ### Synthesizer/music software
-- 
-_TODO - Finish adding tools and links_
+- [Online Theremin](http://femurdesign.com/theremin/)
+- [HTML5 Drum Machine](http://html5drummachine.com/)
+- [Audiosauna](http://www.audiosauna.com/studio/) - Browser-based sound studio
+- [Audiotool](http://www.audiotool.com/) - Another browser-based sound studio
 
 ## Resources On Sonification
 Here are some useful articles:
