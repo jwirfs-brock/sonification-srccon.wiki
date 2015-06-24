@@ -6,7 +6,7 @@ On this wiki, you'll find materials and resources for the "Data Audioization" se
 _TODO - Insert link to Keynote presentation on iCloud_
 
 ## Dataset
-In this session, we will rapidly prototype our own audioizations/sonifications. We'll be using a dataset on [Marvel and DC comic book characters](https://github.com/fivethirtyeight/data/tree/master/comic-characters) published by [FiveThirtyEight](http://fivethirtyeight.com/). (You can also find it in [this repo](https://github.com/jwirfs-brock/sonification-srccon)) It includes a catalog of characters with information such as gender, hero/villain status, when the character was introduced and how often the character has appeared.
+In this session, we will rapidly prototype our own audioizations/sonifications. We'll be using a dataset on [Marvel and DC comic book characters](https://github.com/fivethirtyeight/data/tree/master/comic-characters) published by [FiveThirtyEight](http://fivethirtyeight.com/). (You can also find it in [this repo](https://github.com/jwirfs-brock/sonification-srccon).) It includes a catalog of characters with information such as gender, hero/villain status, when the character was introduced and how often the character has appeared.
 
 Check out Walt Hickey's original article on FiveThirtyEight analyzing and visualizing the data, ["Comic Books Are Still Made By Men, For Men And About Men."](http://fivethirtyeight.com/features/women-in-comic-books/)
 
