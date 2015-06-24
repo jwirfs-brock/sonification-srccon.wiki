@@ -1,3 +1,5 @@
+# Data Audioization: How Do We Bring Numbers To Life With Sound?
+
 On this wiki, you'll find materials and resources for the "Data Audioization" session at SRCCON 2015, facilitated by Jordan Wirfs-Brock and Lauren Benichou.
 
 ## Presentation slides
