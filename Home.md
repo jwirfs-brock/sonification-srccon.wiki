@@ -7,7 +7,11 @@ _TODO - Insert link to Keynote presentation on iCloud_
 
 ## Datasets
 In this session, we will rapidly prototype our own audioizations/sonifications. You have two datasets to choose from:
+
 ### Dataset 1
+[This dataset](https://github.com/jwirfs-brock/sonification-srccon), from Popup Archive, contains the weekly number of mentions of real and fictional people (i.e. Don Draper, Terry Gross) in podcasts for February 2015 through June 2015.
+
+The data was compiled by Shindo Strzelczyk of [Popup Archive](https://www.popuparchive.com/).
 
 ### Dataset 2
 This dataset of [Marvel and DC comic book characters](https://github.com/fivethirtyeight/data/tree/master/comic-characters) was originally published by [FiveThirtyEight](http://fivethirtyeight.com/). (You can also find it in [this repo](https://github.com/jwirfs-brock/sonification-srccon).) It includes a catalog of characters with information such as gender, hero/villain status, when the character was introduced and how often the character has appeared.
