@@ -30,6 +30,7 @@ Here are some tools and software that might be useful as you rapidly prototype a
 - [Audiosauna](http://www.audiosauna.com/studio/) - Browser-based sound studio
 - [Audiotool](http://www.audiotool.com/) - Another browser-based sound studio
 - [Audacity](http://audacityteam.org/) - Free desktop sound editing software
+- [Draw music](http://appsineducation.blogspot.com/2014/01/can-i-draw-music.html) - Several of apps (many of them free) for turning doodles into sound/music
 
 ## Resources On Sonification
 Here are some useful articles:
