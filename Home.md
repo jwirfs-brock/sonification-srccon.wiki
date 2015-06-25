@@ -9,7 +9,7 @@ _TODO - Insert link to Keynote presentation on iCloud_
 In this session, we will rapidly prototype our own audioizations/sonifications. You have two datasets to choose from:
 
 ### Dataset 1
-[This dataset](https://github.com/jwirfs-brock/sonification-srccon), from Popup Archive, contains the weekly number of mentions of real and fictional people (i.e. Don Draper, Terry Gross) in podcasts for February 2015 through June 2015.
+[This dataset](https://github.com/jwirfs-brock/sonification-srccon), from Popup Archive's [Audiosear.ch](https://www.audiosear.ch/) podcast transcription tool, contains the weekly number of mentions of real and fictional people (i.e. Don Draper, Terry Gross) in the top performing podcasts for February 2015 through June 2015.
 
 The data was compiled by Shindo Strzelczyk of [Popup Archive](https://www.popuparchive.com/).
 
