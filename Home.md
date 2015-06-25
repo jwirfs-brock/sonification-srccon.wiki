@@ -3,7 +3,7 @@
 On this wiki, you'll find materials and resources for the "Data Audioization" session at SRCCON 2015, facilitated by Jordan Wirfs-Brock and Lauren Benichou.
 
 ## Presentation slides
-You can view our slides [here](http://bit.ly/audioization_slides).
+You can view our slides [here](https://www.icloud.com/keynote/AwBUCAESEIGvu7LniZ5n1zo-Xao7xh0aKSHC4AYLRjd8IJ5ha3LQ3gouo_EEKkVlsncSJpdmkk0dM0qdCPm5WOYUMCUCAQEEIDNzBMyMY1oK37r3qxhynFcjU18CZc5sVMAGwBHK_8Jo#dataSonification).
 
 ## Datasets
 In this session, we will rapidly prototype our own audioizations/sonifications. You have two datasets to choose from:
